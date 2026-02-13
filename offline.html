@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/exchange-system/image.png">
+    <link rel="shortcut icon" type="image/png" href="/exchange-system/image.png">
+    <link rel="apple-touch-icon" href="/exchange-system/image.png">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>You're Offline - Exchange System</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <style>
+      .offline-container {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: linear-gradient(145deg, #2563eb 0%, #1e40af 100%);
+      }
+      .offline-card {
+        background: white;
+        border-radius: 24px;
+        padding: 48px 32px;
+        max-width: 500px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        animation: slideUp 0.5s ease;
+      }
+      .offline-icon {
+        font-size: 80px;
+        margin-bottom: 24px;
+      }
+      .offline-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: #1f2937;
+        margin-bottom: 16px;
+      }
+      .offline-message {
+        color: #6b7280;
+        font-size: 18px;
+        margin-bottom: 32px;
+        line-height: 1.6;
+      }
+      .retry-btn {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 16px 32px;
+        border-radius: 12px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        margin-bottom: 24px;
+      }
+      .retry-btn:hover {
+        background: #1e4bb3;
+        transform: translateY(-2px);
+      }
+      .cached-pages {
+        border-top: 2px solid #e5e7eb;
+        padding-top: 24px;
+        margin-top: 24px;
+      }
+      .cached-link {
+        display: block;
+        padding: 12px;
+        color: #2563eb;
+        text-decoration: none;
+        font-weight: 500;
+        border-radius: 8px;
+        transition: background 0.2s;
+      }
+      .cached-link:hover {
+        background: #f3f4f6;
+      }
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="offline-container">
+      <div class="offline-card">
+        <div class="offline-icon">📡</div>
+        <h1 class="offline-title">You're Offline</h1>
+        <p class="offline-message">
+          Don't worry! You can still access your dashboard and view cached
+          transactions. We'll automatically reconnect when your internet is
+          back.
+        </p>
+
+        <button onclick="retryConnection()" class="retry-btn">
+          🔄 Try Reconnecting
+        </button>
+
+        <div class="cached-pages">
+          <h3 style="margin-bottom: 16px; color: #374151">
+            Available Offline:
+          </h3>
+          <a href="/user/dashboard.php" class="cached-link">🏠 Dashboard</a>
+          <a href="/user/history.php" class="cached-link"
+            >📋 Transaction History</a
+          >
+          <a href="/user/profile.php" class="cached-link">👤 Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function retryConnection() {
+        if (navigator.onLine) {
+          window.location.reload();
+        } else {
+          alert("Still offline. Please check your internet connection.");
+        }
+      }
+
+      // Listen for connection restore
+      window.addEventListener("online", function () {
+        window.location.reload();
+      });
+    </script>
+  </body>
+</html>

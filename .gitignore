@@ -1,0 +1,62 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Cache
+cache/*
+!cache/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Uploads
+assets/uploads/receipts/*
+!assets/uploads/receipts/.gitkeep
+assets/uploads/statements/*
+!assets/uploads/statements/.gitkeep
+assets/uploads/avatars/*
+!assets/uploads/avatars/.gitkeep
+
+# Backups
+backups/*
+!backups/.gitkeep
+
+# Temp
+temp/*
+!temp/.gitkeep
+
+# Build
+/dist
+/build
+
+# Composer
+composer.phar
+/vendor/
+
+# PHPUnit
+.phpunit.result.cache
+
+# Coverage
+coverage/
+.phpunit_coverage/

@@ -1,0 +1,238 @@
+/* ===== Admin Panel Specific Styles ===== */
+
+/* Admin Dashboard Cards */
+.admin-stat-card {
+  background: linear-gradient(145deg, white, #f8fafc);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Quick Action Grid */
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.quick-action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--dark);
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+
+.quick-action-item:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+  transform: scale(1.02);
+}
+
+.quick-action-item .icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+/* Admin Tables */
+.admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.admin-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--gray);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-table td {
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Status Indicators */
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-dot.active {
+  background: var(--success);
+}
+.status-dot.pending {
+  background: var(--warning);
+}
+.status-dot.suspended {
+  background: var(--danger);
+}
+
+/* Audit Log Specific */
+.audit-timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+.audit-timeline::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+
+.audit-event {
+  position: relative;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border-left: 4px solid var(--primary);
+}
+
+.audit-event::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 24px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 2px solid white;
+}
+
+/* Reconciliation Panel */
+.reconciliation-panel {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 30px;
+}
+
+.match-highlight {
+  background: linear-gradient(145deg, #eff6ff, #dbeafe);
+  border: 2px solid var(--primary);
+  border-radius: 16px;
+  padding: 20px;
+  position: relative;
+}
+
+.match-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: var(--success);
+  color: white;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* System Settings */
+.settings-group {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.settings-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--border);
+}
+
+/* Backup & Restore */
+.backup-card {
+  background: linear-gradient(145deg, #f8fafc, white);
+  border: 2px dashed var(--border);
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.backup-card:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+/* Responsive Admin */
+@media (max-width: 768px) {
+  .admin-stat-card {
+    padding: 16px;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .admin-table td {
+    padding: 12px;
+  }
+
+  .audit-timeline {
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Print Styles for Admin */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .admin-table td {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}

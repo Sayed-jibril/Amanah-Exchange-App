@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /api/
+Disallow: /temp/
+Disallow: /cache/
+Disallow: /logs/
+Sitemap: https://your-domain.com/sitemap.xml

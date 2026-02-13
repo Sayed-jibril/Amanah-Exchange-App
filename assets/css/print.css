@@ -1,0 +1,189 @@
+/* ===== Print Stylesheet ===== */
+
+@media print {
+  /* Reset */
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+    line-height: 1.5;
+    margin: 0.5in;
+    padding: 0;
+  }
+
+  /* Hide non-printable elements */
+  .no-print,
+  .mobile-nav,
+  .admin-header,
+  .user-header,
+  footer,
+  .btn,
+  .alert,
+  .modal,
+  .install-pwa,
+  .sidebar,
+  aside,
+  nav:not(.print-nav) {
+    display: none !important;
+  }
+
+  /* Show printable content */
+  .print-only {
+    display: block !important;
+  }
+
+  /* Container adjustments */
+  .container {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Card styles for print */
+  .card {
+    border: 1px solid #ddd;
+    box-shadow: none;
+    margin-bottom: 20px;
+    padding: 15px;
+    break-inside: avoid;
+  }
+
+  /* Table styles for print */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+  }
+
+  th {
+    background: #f0f0f0;
+    font-weight: bold;
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+
+  td {
+    padding: 8px;
+    border: 1px solid #ddd;
+  }
+
+  /* Transaction receipt */
+  .receipt {
+    font-family: monospace;
+    border: 2px dashed #666;
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  /* QR Code for verification */
+  .qr-code {
+    display: block;
+    margin: 20px auto;
+    width: 150px;
+    height: 150px;
+  }
+
+  /* Page breaks */
+  .page-break {
+    page-break-before: always;
+  }
+
+  .page-break-after {
+    page-break-after: always;
+  }
+
+  /* Keep together */
+  .keep-together {
+    page-break-inside: avoid;
+  }
+
+  /* Report headers */
+  .report-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #333;
+  }
+
+  .report-header h1 {
+    font-size: 24pt;
+    margin-bottom: 5px;
+  }
+
+  .report-header .meta {
+    color: #666;
+    font-size: 10pt;
+  }
+
+  /* Signature line */
+  .signature-line {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+  }
+
+  /* Color adjustments */
+  .badge-success,
+  .badge-pending,
+  .badge-danger,
+  .badge-warning {
+    background: white;
+    border: 1px solid black;
+    color: black;
+    padding: 2px 6px;
+  }
+}
+
+/* Screen-only elements */
+.print-only {
+  display: none;
+}
+
+/* Invoice layout */
+.invoice {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.invoice-details {
+  margin-bottom: 30px;
+}
+
+.invoice-table {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.invoice-total {
+  text-align: right;
+  font-size: 16px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #333;
+}
+
+/* Transaction receipt */
+.receipt {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 30px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.receipt-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.receipt-qr {
+  text-align: center;
+  margin: 20px 0;
+}

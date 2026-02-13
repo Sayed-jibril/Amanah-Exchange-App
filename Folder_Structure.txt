@@ -1,0 +1,194 @@
+exchange-system/
+│
+├── 📄 index.php
+├── 📄 .htaccess
+├── 📄 install.php
+├── 📄 manifest.json
+├── 📄 sw.js
+├── 📄 offline.html
+├── 📄 register.php
+├── 📄 forgot-password.php
+├── 📄 reset-password.php
+├── 📄 verify-email.php
+├── 📄 logout.php
+├── 📄 404.php
+├── 📄 500.php
+│
+├── 📁 assets/
+│   ├── 📁 css/
+│   │   ├── 📄 style.css
+│   │   ├── 📄 admin.css
+│   │   └── 📄 print.css
+│   │
+│   ├── 📁 js/
+│   │   ├── 📄 app.js
+│   │   ├── 📄 pwa.js
+│   │   ├── 📄 admin.js
+│   │   ├── 📄 charts.js
+│   │   └── 📄 validation.js
+│   │
+│   ├── 📁 images/
+│   │   ├── 📄 logo.png
+│   │   ├── 📄 favicon.ico
+│   │   ├── 📄 og-image.jpg
+│   │   └── 📁 icons/
+│   │       ├── 📄 icon-72x72.png
+│   │       ├── 📄 icon-96x96.png
+│   │       ├── 📄 icon-128x128.png
+│   │       ├── 📄 icon-144x144.png
+│   │       ├── 📄 icon-152x152.png
+│   │       ├── 📄 icon-192x192.png
+│   │       ├── 📄 icon-384x384.png
+│   │       ├── 📄 icon-512x512.png
+│   │       └── 📄 maskable-icon-512x512.png
+│   │
+│   ├── 📁 webfonts/
+│   │   └── (font files)
+│   │
+│   └── 📁 uploads/
+│       ├── 📁 receipts/
+│       │   └── 📄 .gitkeep
+│       ├── 📁 statements/
+│       │   └── 📄 .gitkeep
+│       └── 📁 avatars/
+│           └── 📄 .gitkeep
+│
+├── 📁 config/
+│   ├── 📄 database.php
+│   ├── 📄 app.php
+│   └── 📄 constants.php
+│
+├── 📁 includes/
+│   ├── 📄 auth.php
+│   ├── 📄 functions.php
+│   ├── 📄 middleware.php
+│   ├── 📄 admin-header.php
+│   ├── 📄 user-header.php
+│   ├── 📄 footer.php
+│   ├── 📄 sidebar-admin.php
+│   ├── 📄 sidebar-user.php
+│   └── 📄 validation.php
+│
+├── 📁 admin/
+│   ├── 📄 index.php
+│   ├── 📄 dashboard.php
+│   ├── 📄 users.php
+│   ├── 📄 user-create.php
+│   ├── 📄 user-edit.php
+│   ├── 📄 user-view.php
+│   ├── 📄 rates.php
+│   ├── 📄 rate-history.php
+│   ├── 📄 transactions.php
+│   ├── 📄 transaction-detail.php
+│   ├── 📄 transaction-edit.php
+│   ├── 📄 reconcile.php
+│   ├── 📄 manual-match.php
+│   ├── 📄 view-statement.php
+│   ├── 📄 user-transactions.php
+│   ├── 📄 reports.php
+│   ├── 📄 report-generate.php
+│   ├── 📄 settings.php
+│   ├── 📄 audit-logs.php
+│   ├── 📄 notifications.php
+│   ├── 📄 backup.php
+│   ├── 📄 restore.php
+│   └── 📄 activity-logs.php
+│
+├── 📁 user/
+│   ├── 📄 index.php
+│   ├── 📄 dashboard.php
+│   ├── 📄 new-transaction.php
+│   ├── 📄 history.php
+│   ├── 📄 transaction-detail.php
+│   ├── 📄 upload-receipt.php
+│   ├── 📄 profile.php
+│   ├── 📄 profile-edit.php
+│   ├── 📄 change-password.php
+│   ├── 📄 deactivate-account.php
+│   ├── 📄 notifications.php
+│   ├── 📄 mark-read.php
+│   ├── 📄 support.php
+│   ├── 📄 faq.php
+│   └── 📄 rate-alerts.php
+│
+├── 📁 api/
+│   ├── 📄 v1/
+│   │   ├── 📄 auth.php
+│   │   ├── 📄 users.php
+│   │   ├── 📄 transactions.php
+│   │   ├── 📄 rates.php
+│   │   ├── 📄 reconcile.php
+│   │   ├── 📄 notifications.php
+│   │   ├── 📄 reports.php
+│   │   └── 📄 webhook.php
+│   │
+│   ├── 📄 match-transaction.php
+│   ├── 📄 update-rate.php
+│   ├── 📄 upload-receipt.php
+│   ├── 📄 get-stats.php
+│   ├── 📄 get-notifications.php
+│   ├── 📄 search-transactions.php
+│   ├── 📄 get-exchange-rate.php
+│   ├── 📄 validate-reference.php
+│   └── 📄 process-csv.php
+│
+├── 📁 sql/
+│   ├── 📄 database.sql
+│   ├── 📄 migrations/
+│   │   ├── 📄 001_initial_schema.sql
+│   │   ├── 📄 002_add_rates_table.sql
+│   │   ├── 📄 003_add_bank_tables.sql
+│   │   └── 📄 004_add_notifications.sql
+│   │
+│   └── 📄 seeds/
+│       ├── 📄 admin_user.sql
+│       ├── 📄 sample_data.sql
+│       └── 📄 settings.sql
+│
+├── 📁 logs/
+│   ├── 📄 .gitkeep
+│   ├── 📄 error.log
+│   ├── 📄 access.log
+│   └── 📄 audit.log
+│
+├── 📁 cache/
+│   └── 📄 .gitkeep
+│
+├── 📁 temp/
+│   └── 📄 .gitkeep
+│
+├── 📁 vendor/
+│   ├── 📄 autoload.php
+│   └── 📁 composer/
+│       ├── 📄 installed.json
+│       └── 📁 src/
+│
+├── 📁 tests/
+│   ├── 📁 unit/
+│   │   ├── 📄 UserTest.php
+│   │   ├── 📄 TransactionTest.php
+│   │   └── 📄 RateTest.php
+│   │
+│   └── 📁 integration/
+│       ├── 📄 ReconciliationTest.php
+│       └── 📄 APITest.php
+│
+├── 📁 docs/
+│   ├── 📄 README.md
+│   ├── 📄 INSTALL.md
+│   ├── 📄 API.md
+│   ├── 📄 USER_GUIDE.md
+│   ├── 📄 ADMIN_GUIDE.md
+│   └── 📁 images/
+│
+├── 📄 .htaccess
+├── 📄 .env.example
+├── 📄 .gitignore
+├── 📄 composer.json
+├── 📄 package.json
+├── 📄 webpack.config.js
+├── 📄 phpunit.xml
+├── 📄 robots.txt
+├── 📄 sitemap.xml
+├── 📄 README.md
+└── 📄 LICENSE
